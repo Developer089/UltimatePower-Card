@@ -103,6 +103,10 @@ Senzory výkonu mohou být ve W nebo kW.
 
 ### Skupiny spotřebičů
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Developer089/UltimatePower-Card/main/docs/images/groups-dark-cs.png" width="380" alt="Spotřebiče ve skupinách pod domem">
+</p>
+
 Spotřebiče jde vnořovat, například hlavní elektroměr → byt → jeho spotřebiče. Položka s `children` je skupina. Klik na skupinu její spotřebiče skryje nebo zobrazí.
 
 ```yaml
