@@ -21,7 +21,7 @@ import {
 } from './statistics';
 import type { ApplianceConfig, UltimatePowerCardConfig } from './types';
 
-const VERSION = '0.3.1';
+const VERSION = '0.3.2';
 
 type Pt = [number, number];
 type Tone = 'pos' | 'neg';
