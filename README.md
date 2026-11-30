@@ -103,6 +103,10 @@ Power sensors may be in W or kW.
 
 ### Appliance groups
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Developer089/UltimatePower-Card/main/docs/images/groups-dark-en.png" width="380" alt="Appliances nested in groups below the house">
+</p>
+
 Appliances can be nested, for example main meter → flat → its appliances. Give an item `children` and it becomes a group. A click on the group hides or shows its children.
 
 ```yaml
