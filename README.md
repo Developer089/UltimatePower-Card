@@ -30,6 +30,10 @@ Not yet available: visual config editor, custom colours and icons.
 
 ### HACS
 
+[![Open this repository in HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Developer089&repository=UltimatePower-Card&category=plugin)
+
+The button opens the repository in HACS on your Home Assistant. Or add it by hand:
+
 1. HACS → **⋮** → **Custom repositories**.
 2. Add `Developer089/UltimatePower-Card`, type **Dashboard** (called *Lovelace* in older HACS).
 3. Find **UltimatePower Card**, download it and reload the browser.

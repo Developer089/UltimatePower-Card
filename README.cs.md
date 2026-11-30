@@ -30,6 +30,10 @@ Zatím chybí: vizuální editor nastavení, vlastní barvy a ikony.
 
 ### HACS
 
+[![Otevřít repozitář v HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Developer089&repository=UltimatePower-Card&category=plugin)
+
+Tlačítko otevře repozitář v HACS ve tvém Home Assistantu. Nebo ho přidej ručně:
+
 1. HACS → **⋮** → **Vlastní repozitáře**.
 2. Přidej `Developer089/UltimatePower-Card`, typ **Dashboard** (ve starším HACS *Lovelace*).
 3. Najdi **UltimatePower Card**, stáhni ji a obnov stránku v prohlížeči.
