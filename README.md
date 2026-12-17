@@ -1,6 +1,6 @@
 # UltimatePower Card
 
-**English** · [Česky](README.cs.md)
+**English** · [Česky](README.cs.md) · [Deutsch](README.de.md)
 
 A Home Assistant dashboard card that shows where your energy is flowing right now: solar production, house consumption, batteries and the grid, with animated flows and an energy balance you can page through. The layout follows the energy monitor known from Loxone.
 
