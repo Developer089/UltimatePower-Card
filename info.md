@@ -10,4 +10,4 @@ Karta toku energie pro Home Assistant: výroba z fotovoltaiky, spotřeba domu, b
 - House load computed from PV, grid and battery · spotřeba domu počítaná z FVE, sítě a baterie
 - Energy balance with paging into the past · bilance energie s listováním do minulosti
 
-[Documentation (English)](https://github.com/Developer089/UltimatePower-Card#readme) · [Dokumentace (česky)](https://github.com/Developer089/UltimatePower-Card/blob/main/README.cs.md)
+[Documentation (English)](https://github.com/Developer089/UltimatePower-Card#readme) · [Dokumentace (česky)](https://github.com/Developer089/UltimatePower-Card/blob/main/README.cs.md) · [Dokumentation (Deutsch)](https://github.com/Developer089/UltimatePower-Card/blob/main/README.de.md)
