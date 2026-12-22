@@ -2,6 +2,8 @@
 
 [English](README.md) · **Česky** · [Deutsch](README.de.md)
 
+[![SolarML pilot](https://img.shields.io/badge/SolarML-pilotn%C3%AD%20program-F7B500.svg)](https://solarml.cz/pilot?utm_source=github&utm_medium=readme&utm_campaign=ultimatepower)
+
 Karta pro Home Assistant, která ukazuje, kudy právě teče energie: výroba z fotovoltaiky, spotřeba domu, baterie a síť. Toky jsou animované a pod schématem je bilance energie, ve které se dá listovat do minulosti. Rozložení vychází z monitoru energie známého z Loxone.
 
 <p>
@@ -25,6 +27,12 @@ Na obrázcích jsou ukázková data.
 - Klik na uzel otevře jeho detail v Home Assistantu. České, anglické a německé popisky, světlý i tmavý motiv.
 
 Zatím chybí: vizuální editor nastavení, vlastní barvy a ikony.
+
+## Chytřejší řízení se SolarML (pilotní program)
+
+SolarML je doplněk pro Home Assistant, který podle předpovědi výroby FVE, spotřeby domácnosti a cen elektřiny plánuje a řídí baterii, střídač, wallbox a ohřev vody. Má vlastní přehled toků energie a statistiky, takže tuto kartu nepotřebuje; karta je pro ty, kdo chtějí podobný přehled přímo na nástěnce Home Assistantu. Na sobě nezávisí a karta zůstává plně použitelná i bez SolarML.
+
+Hledáme pilotní testery s fotovoltaikou a Home Assistantem. **[Přihlásit se do pilotu →](https://solarml.cz/pilot?utm_source=github&utm_medium=readme&utm_campaign=ultimatepower)**
 
 ## Instalace
 

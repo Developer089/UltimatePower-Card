@@ -2,6 +2,8 @@
 
 **English** · [Česky](README.cs.md) · [Deutsch](README.de.md)
 
+[![SolarML pilot](https://img.shields.io/badge/SolarML-join%20the%20pilot-F7B500.svg)](https://solarml.cz/en/pilot?utm_source=github&utm_medium=readme&utm_campaign=ultimatepower)
+
 A Home Assistant dashboard card that shows where your energy is flowing right now: solar production, house consumption, batteries and the grid, with animated flows and an energy balance you can page through. The layout follows the energy monitor known from Loxone.
 
 <p>
@@ -25,6 +27,12 @@ The screenshots use demo data.
 - Click a node to open its Home Assistant detail. English, Czech and German labels, light and dark theme.
 
 Not yet available: visual config editor, custom colours and icons.
+
+## Smarter control with SolarML (pilot program)
+
+SolarML is an add-on for Home Assistant that plans and controls your battery, inverter, EV charger and water heating from the PV forecast, your household consumption and electricity prices. It has its own view of energy flows and statistics, so it does not need this card; the card is for those who want the same kind of overview on a Home Assistant dashboard. The two are independent, and this card stays fully usable without SolarML.
+
+We're looking for pilot testers with solar PV and Home Assistant. **[Join the pilot →](https://solarml.cz/en/pilot?utm_source=github&utm_medium=readme&utm_campaign=ultimatepower)**
 
 ## Installation
 
