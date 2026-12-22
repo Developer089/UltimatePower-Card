@@ -1,6 +1,6 @@
 # UltimatePower Card
 
-**English** · [Česky](README.cs.md)
+**English** · [Česky](README.cs.md) · [Deutsch](README.de.md)
 
 A Home Assistant dashboard card that shows where your energy is flowing right now: solar production, house consumption, batteries and the grid, with animated flows and an energy balance you can page through. The layout follows the energy monitor known from Loxone.
 
@@ -22,7 +22,7 @@ The screenshots use demo data.
 - **No house sensor needed:** the house load is computed from PV, grid and battery. Whatever your listed appliances do not cover is shown as "Other".
 - **Energy balance:** production, consumption, grid import and export, self-sufficiency and self-consumption per day, week, month or year. Page into the past with the arrows or by swiping the chart. The section can be switched off.
 - **Batteries either way:** one signed power sensor, or separate charge and discharge sensors.
-- Click a node to open its Home Assistant detail. English and Czech labels, light and dark theme.
+- Click a node to open its Home Assistant detail. English, Czech and German labels, light and dark theme.
 
 Not yet available: visual config editor, custom colours and icons.
 

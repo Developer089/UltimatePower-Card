@@ -1,6 +1,6 @@
 # UltimatePower Card
 
-[English](README.md) · **Česky**
+[English](README.md) · **Česky** · [Deutsch](README.de.md)
 
 Karta pro Home Assistant, která ukazuje, kudy právě teče energie: výroba z fotovoltaiky, spotřeba domu, baterie a síť. Toky jsou animované a pod schématem je bilance energie, ve které se dá listovat do minulosti. Rozložení vychází z monitoru energie známého z Loxone.
 
@@ -22,7 +22,7 @@ Na obrázcích jsou ukázková data.
 - **Bez senzoru spotřeby domu:** spotřeba se počítá z fotovoltaiky, sítě a baterie. Co nepokryjí zadané spotřebiče, ukáže se jako „Ostatní".
 - **Bilance energie:** výroba, spotřeba, odběr a dodávka do sítě, soběstačnost a vlastní spotřeba za den, týden, měsíc nebo rok. Listuje se šipkami nebo tažením po grafu. Sekci lze vypnout.
 - **Baterie oběma způsoby:** jeden senzor výkonu se znaménkem, nebo zvlášť senzor nabíjení a vybíjení.
-- Klik na uzel otevře jeho detail v Home Assistantu. České a anglické popisky, světlý i tmavý motiv.
+- Klik na uzel otevře jeho detail v Home Assistantu. České, anglické a německé popisky, světlý i tmavý motiv.
 
 Zatím chybí: vizuální editor nastavení, vlastní barvy a ikony.
 

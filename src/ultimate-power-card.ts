@@ -83,6 +83,18 @@ const WORDS = {
     statsError: 'Statistics could not be loaded.',
     skipped: 'Meter glitches left out: {n}. Fix them in Developer tools → Statistics.',
   },
+  de: {
+    production: 'Produktion', consumption: 'Verbrauch', battery: 'Batteriespeicher', grid: 'Netz',
+    import: 'beziehen', export: 'einspeisen', charging: 'laden', discharging: 'entladen', idle: 'Leerlauf',
+    other: 'Sonstige', day: 'Tag', week: 'Woche', month: 'Monat', year: 'Jahr',
+    today: 'Heute', yesterday: 'Gestern', thisWeek: 'Diese Woche', lastWeek: 'Letzte Woche',
+    pvEnergy: 'Solarproduktion', houseEnergy: 'Hausverbrauch', gridIn: 'Netzbezug', gridOut: 'Netzeinspeisung',
+    selfSufficiency: 'Autarkie', selfConsumption: 'Eigenverbrauch',
+    prev: 'Vorheriger Zeitraum', next: 'Nächster Zeitraum', loading: 'Statistiken werden geladen...',
+    noStats: 'Keine Statistiken verfügbar. Richte das Energie-Dashboard in Home Assistant ein oder nutze die Option statistics der Karte.',
+    statsError: 'Statistiken konnten nicht geladen werden.',
+    skipped: 'Ausgelassene Zählersprünge: {n}. Korrigiere sie unter Werkzeuge → Statistiken.',
+  },
 };
 
 const sum = (a: number[]): number => a.reduce((s, v) => s + v, 0);
@@ -208,7 +220,10 @@ export class UltimatePowerCard extends LitElement {
   // ------------------------------------------------------------------ helpers
 
   private get _w() {
-    return (this.hass?.language ?? 'en').startsWith('cs') ? WORDS.cs : WORDS.en;
+    const lang = this.hass?.language ?? 'en';
+    if (lang.startsWith('de')) return WORDS.de;
+    if (lang.startsWith('cs')) return WORDS.cs;
+    return WORDS.en;
   }
 
   private _entities(): string[] {
